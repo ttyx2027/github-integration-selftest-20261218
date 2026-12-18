@@ -1,2 +1,5 @@
-# github-integration-selftest-20261218
-Automated self-test repo for the github-integration tool
+# GitHub Integration Selftest
+
+This repository validates the clone, commit, and push workflow.
+
+Created by WorkBuddy on 2026-12-18.
